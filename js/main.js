@@ -1,4 +1,4 @@
-var WHATSAPP = "5518000000000", INSTAGRAM = "https://www.instagram.com/usesolluna_/";
+var WHATSAPP = "5518997241902", INSTAGRAM = "https://www.instagram.com/usesolluna_/";
 document.querySelectorAll(".wa").forEach(function (a) {
     var p = a.getAttribute("data-p");
     a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(p ? "Olá! Tenho interesse na peça " + p + ". Pode me passar mais informações?" : "Olá! Gostaria de fazer uma encomenda."); a.target = "_blank"; a.rel = "noopener"
