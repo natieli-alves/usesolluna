@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Use Sol Luna — Peças sob encomenda</title>
+<meta name="claude:search" content="Vitrine virtual da marca Use Sol Luna, com peças feitas sob encomenda e pedidos pelo WhatsApp. Visual editorial em marfim e dourado discreto, com hero em tela cheia, grade compacta de peças com fotos editoriais maiores e assinatura gigante no rodapé. Sem carrinho nem checkout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <div><button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  <nav class="menu" id="menu"><a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#sobre">Sobre</a><a href="#encomendas">Encomendas</a><a href="#contato">Contato</a></nav></div>
+  <a class="logo" href="#inicio" aria-label="Use Sol Luna — início"><img src="imagens/Logo.jpeg" alt="Sol Luna"></a>
+  <a class="btn sm wa" href="#">Encomendar</a>
+ </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+ <!-- Foto principal: coloque <img src="foto-hero.jpg" alt="..."> dentro da div .ph -->
+ <div class="ph" role="img" aria-label="Espaço para a foto principal">
+  <div class="in"><h1>USE SOL LUNA</h1><p>Detalhes que tornam cada momento especial.</p><a class="btn" href="#produtos">Conheça as peças</a></div>
+ </div>
+</section>
+
+<section class="intro">
+ <div class="wrap">
+  <h2>Feito para momentos especiais.</h2>
+  <p>A Use Sol Luna trabalha com peças selecionadas e preparadas sob encomenda. Cada pedido é pensado com calma, valorizando os detalhes e a experiência de quem escolhe.</p>
+ </div>
+</section>
+
+<section class="shop" id="produtos">
+ <div class="wrap">
+  <div class="bar">
+   <h2>Nossas peças</h2>
+   <div class="filters" role="group" aria-label="Filtrar peças">
+    <button aria-pressed="true" data-f="all">Todas</button><button aria-pressed="false" data-f="novidades">Novidades</button><button aria-pressed="false" data-f="destaques">Destaques</button><button aria-pressed="false" data-f="presentes">Presentes</button><button aria-pressed="false" data-f="kits">Kits</button><button aria-pressed="false" data-f="encomendas">Encomendas</button>
+   </div>
+  </div>
+  <!-- Cada peça: troque nome e descrição e coloque <img> dentro do primeiro .ph. Fotos editoriais: .ed -->
+  <div class="grid">
+   <article class="item" data-cat="novidades destaques"><div class="ph"><div class="ph"></div></div><h3>Peça Aurora</h3><p>Descrição curta da peça.</p><a class="link wa" data-p="Peça Aurora" href="#">Tenho interesse</a></article>
+   <article class="item" data-cat="presentes"><div class="ph b"><div class="ph b"></div></div><h3>Peça Lunar</h3><p>Descrição curta da peça.</p><a class="link wa" data-p="Peça Lunar" href="#">Tenho interesse</a></article>
+   <article class="item" data-cat="destaques"><div class="ph d"><div class="ph d"></div></div><h3>Peça Estrela</h3><p>Descrição curta da peça.</p><a class="link wa" data-p="Peça Estrela" href="#">Tenho interesse</a></article>
+   <article class="item" data-cat="novidades"><div class="ph"><div class="ph"></div></div><h3>Peça Eclipse</h3><p>Descrição curta da peça.</p><a class="link wa" data-p="Peça Eclipse" href="#">Tenho interesse</a></article>
+   <article class="item" data-cat="presentes kits"><div class="ph d"><div class="ph d"></div></div><h3>Peça Raio</h3><p>Descrição curta da peça.</p><a class="link wa" data-p="Peça Raio" href="#">Tenho interesse</a></article>
+   <article class="item" data-cat="destaques"><div class="ph b"><div class="ph b"></div></div><h3>Peça Alvorada</h3><p>Descrição curta da peça.</p><a class="link wa" data-p="Peça Alvorada" href="#">Tenho interesse</a></article>
+   <article class="item ed" data-cat="__ed"><div class="ph c" role="img" aria-label="Foto editorial"></div></article>
+   <article class="item" data-cat="novidades"><div class="ph"><div class="ph"></div></div><h3>Peça Crescente</h3><p>Descrição curta da peça.</p><a class="link wa" data-p="Peça Crescente" href="#">Tenho interesse</a></article>
+   <article class="item" data-cat="encomendas"><div class="ph d"><div class="ph d"></div></div><h3>Peça Sob Medida</h3><p>Criada a partir da sua ideia.</p><a class="link wa" data-p="Peça Sob Medida" href="#">Tenho interesse</a></article>
+   <article class="item ed" data-cat="__ed"><div class="ph c" role="img" aria-label="Foto editorial"></div></article>
+   <article class="item" data-cat="kits presentes"><div class="ph b"><div class="ph b"></div></div><h3>Kit Presente</h3><p>Descrição curta do kit.</p><a class="link wa" data-p="Kit Presente" href="#">Tenho interesse</a></article>
+   <article class="item" data-cat="kits"><div class="ph"><div class="ph"></div></div><h3>Kit Celebração</h3><p>Descrição curta do kit.</p><a class="link wa" data-p="Kit Celebração" href="#">Tenho interesse</a></article>
+   <article class="item" data-cat="encomendas destaques"><div class="ph d"><div class="ph d"></div></div><h3>Peça Horizonte</h3><p>Descrição curta da peça.</p><a class="link wa" data-p="Peça Horizonte" href="#">Tenho interesse</a></article>
+   <article class="item" data-cat="novidades presentes"><div class="ph b"><div class="ph b"></div></div><h3>Peça Brilho</h3><p>Descrição curta da peça.</p><a class="link wa" data-p="Peça Brilho" href="#">Tenho interesse</a></article>
+  </div>
+ </div>
+</section>
+
+<section class="feature" aria-label="Destaque"><div class="ph c"><blockquote>Pequenos detalhes, grandes momentos.</blockquote></div></section>
+
+<section class="steps" id="encomendas">
+ <div class="wrap">
+  <h2>Como funciona</h2>
+  <ol>
+   <li><span class="n">1</span><h3>Escolha sua peça</h3><p>Navegue pela vitrine e encontre o que mais combina com você.</p></li>
+   <li><span class="n">2</span><h3>Fale conosco</h3><p>Clique no botão de WhatsApp para consultar disponibilidade e detalhes.</p></li>
+   <li><span class="n">3</span><h3>Faça sua encomenda</h3><p>Combinamos todos os detalhes diretamente pelo WhatsApp.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="about" id="sobre">
+ <div class="wrap">
+  <div class="ph b" role="img" aria-label="Espaço para o retrato da proprietária"></div>
+  <div>
+   <h2>Sobre a Sol Luna</h2>
+   <!-- Substituir pelos textos reais da proprietária -->
+   <p>Aqui entra a história da marca: como tudo começou, o que inspira cada peça e o jeito de acompanhar cada encomenda.</p>
+   <p>Um ou dois parágrafos curtos, na voz de quem criou a Sol Luna.</p>
+   <div class="sig">Nome da proprietária</div>
+  </div>
+ </div>
+</section>
+
+<section class="insta">
+ <div class="wrap">
+  <h2>No Instagram</h2>
+  <div class="tiles"><a class="il" href="#"><div class="ph"></div></a><a class="il" href="#"><div class="ph b"></div></a><a class="il" href="#"><div class="ph c"></div></a><a class="il" href="#"><div class="ph d"></div></a><a class="il" href="#"><div class="ph b"></div></a><a class="il" href="#"><div class="ph"></div></a></div>
+  <a class="btn il" href="#">@usesolluna_</a>
+ </div>
+</section>
+
+<section class="cta" id="contato">
+ <div class="wrap">
+  <h2>Gostou de alguma peça?</h2>
+  <p>Fale com a gente e faça sua encomenda.</p>
+  <a class="btn gold wa" href="#">Encomendar pelo WhatsApp</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="cols">
+   <a class="logo" href="#inicio" aria-label="Início"><img src="imagens/Logo.jpeg" alt="Sol Luna"></a>
+   <div><h4>Contato</h4><a class="wa" href="#">WhatsApp</a><a class="il" href="#">@usesolluna_</a><p>Presidente Prudente, SP</p></div>
+   <div><h4>Navegar</h4><a href="#produtos">Produtos</a><a href="#sobre">Sobre</a><a href="#encomendas">Como encomendar</a></div>
+  </div>
+  <div class="mark" aria-hidden="true">SOLLUNA</div>
+  <div class="copy">© 2026 Use Sol Luna. Todos os direitos reservados.</div>
+ </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
