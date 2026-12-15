@@ -13,3 +13,11 @@ document.querySelectorAll(".filters button").forEach(function (btn) {
         var f = btn.dataset.f; document.querySelectorAll(".item").forEach(function (i) { i.classList.toggle("hide", f !== "all" && i.dataset.cat.split(" ").indexOf(f) < 0) })
     })
 });
+var d = document.createElement("dialog"), g = document.createElement("img");
+d.style.cssText = "padding:0;border:0"; g.style.maxHeight = "85vh";
+d.appendChild(g); document.body.appendChild(d);
+d.addEventListener("click", function () { d.close() });
+document.querySelectorAll(".item img").forEach(function (img) {
+    img.style.cursor = "zoom-in";
+    img.addEventListener("click", function () { g.src = img.src; g.alt = img.alt; d.showModal() });
+});
