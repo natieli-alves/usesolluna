@@ -715,7 +715,8 @@ footer .cols a:hover {
     border-top: 1px solid var(--line);
     padding: 1.3rem 0 calc(1.3rem + env(safe-area-inset-bottom, 0px));
     font-size: .8rem;
-    color: var(--mute)
+    color: var(--mute);
+    text-align: center;
 }
 
 @media(max-width:760px) {
