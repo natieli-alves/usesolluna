@@ -208,6 +208,10 @@ body::before {
         display: block
     }
 
+    .nav .btn {
+    display: none;
+    }
+
     .menu {
         position: absolute;
         left: 0;
